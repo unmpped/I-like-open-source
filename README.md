@@ -12,7 +12,8 @@ Each finding comes with a risk level and confidence score, with MITRE ATT&CK map
 
 You also get terminal, JSON, HTML and SARIF reports.
 
-Runs on Windows and Linux, written in C++20, completely offline. No telemetry, no network requests and no files sent anywhere.
+-runs on Windows and Linux
+-written in C++20.
 
 Pretty useful tool if you work with large codebases.
 
